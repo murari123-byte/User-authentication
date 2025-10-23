@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h2>Welcome {{ user.first_name }} {{ user.last_name }}</h2>
+    <p>User Type: {{ user.user_type }}</p>
+    <p>Email: {{ user.email }}</p>
+    <p>Address: {{ user.address_line1 }}, {{ user.city }}, {{ user.state }}, {{ user.pincode }}</p>
+    <img src="{{ user.profile_pic.url }}" alt="Profile Picture" width="100">
+</body>
+</html>

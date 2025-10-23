@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Patient Dashboard</h2>
+
+<div>
+  <p>Name: {{ user.first_name }} {{ user.last_name }}</p>
+  <p>Username: {{ user.username }}</p>
+  <p>Email: {{ user.email }}</p>
+  {% if user.profile_pic %}
+    <img src="{{ user.profile_pic.url }}" alt="Profile picture" width="120" height="120">
+  {% else %}
+    <p>No profile picture provided.</p>
+  {% endif %}
+  <p>Address: {{ user.address_line1 }}, {{ user.city }}, {{ user.state }}, {{ user.pincode }}</p>
+  <p>Role: {{ user.user_type|capfirst }}</p>
+</div>
+{% endblock %}
